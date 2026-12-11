@@ -122,6 +122,7 @@ export type Project = {
   summary: string;
   highlights: string[];
   tags: string[];
+  image: string;
   /** 카드 썸네일 색상 (hue 0~360) */
   hue: number;
 };
@@ -133,6 +134,7 @@ export const projects: Project[] = [
     summary: "학습 콘텐츠 조회와 문제 풀이 등 교육 인터페이스 개발",
     highlights: ["학습 콘텐츠 조회", "문제 풀이 등 교육 인터페이스 개발"],
     tags: ["React", "TypeScript", "GitLab"],
+    image: "/textbook_back.png",
     hue: 335,
   },
   {
@@ -146,6 +148,7 @@ export const projects: Project[] = [
       "데이터 리스트·필터·페이지네이션 구현",
     ],
     tags: ["React", "Next.js"],
+    image: "/coachmi_back.png",
     hue: 265,
   },
   {
@@ -154,6 +157,7 @@ export const projects: Project[] = [
     summary: "소환사 전적·챔피언 통계·커뮤니티 기능 구현",
     highlights: ["소환사 전적", "챔피언 통계", "커뮤니티 기능 구현"],
     tags: ["HTML", "CSS", "Spring", "Oracle"],
+    image: "/yalolza_back.png",
     hue: 215,
   },
   {
@@ -162,6 +166,7 @@ export const projects: Project[] = [
     summary: "토픽·스포츠 커뮤니티, 메인 상점·마이페이지 UI 구현",
     highlights: ["토픽·스포츠 커뮤니티", "메인 상점·마이페이지 UI 구현"],
     tags: ["React", "Node.js", "MongoDB"],
+    image: "/oo_back.png",
     hue: 165,
   },
   {
@@ -170,6 +175,7 @@ export const projects: Project[] = [
     summary: "강아지 용품 쇼핑 앱의 상품 탐색·상세 UI 구현",
     highlights: ["강아지 용품 쇼핑 앱", "상품 탐색·상세 UI 구현"],
     tags: ["Kotlin", "Android"],
+    image: "/babydog_back.png",
     hue: 35,
   },
   {
@@ -178,6 +184,7 @@ export const projects: Project[] = [
     summary: "화장품 브랜드 웹사이트 퍼블리싱 및 반응형 UI 구현",
     highlights: ["화장품 브랜드 웹사이트 퍼블리싱", "반응형 UI 구현"],
     tags: ["퍼블리싱", "반응형"],
+    image: "/dalba_back.png",
     hue: 350,
   },
   {
@@ -186,6 +193,7 @@ export const projects: Project[] = [
     summary: "의료 예약 웹사이트 반응형 퍼블리싱",
     highlights: ["의료 예약 웹사이트", "반응형 퍼블리싱"],
     tags: ["퍼블리싱", "반응형"],
+    image: "/wenerd_back.png",
     hue: 190,
   },
   {
@@ -194,6 +202,7 @@ export const projects: Project[] = [
     summary: "이사 서비스 웹사이트 반응형 UI 구현",
     highlights: ["이사 서비스 웹사이트", "반응형 UI 구현"],
     tags: ["퍼블리싱", "반응형"],
+    image: "/aisa_back.png",
     hue: 120,
   },
   {
@@ -202,6 +211,7 @@ export const projects: Project[] = [
     summary: "소모임 웹서비스 모바일 중심 퍼블리싱",
     highlights: ["소모임 웹서비스", "모바일 중심 퍼블리싱"],
     tags: ["퍼블리싱", "모바일"],
+    image: "/sodong_back.png",
     hue: 20,
   },
   {
@@ -210,6 +220,7 @@ export const projects: Project[] = [
     summary: "여러 버전의 반응형 홈페이지 퍼블리싱",
     highlights: ["여러 버전의 반응형 홈페이지 퍼블리싱"],
     tags: ["퍼블리싱", "반응형"],
+    image: "/b2b_back.png",
     hue: 300,
   },
 ];
