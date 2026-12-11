@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+/*
+  색상·폰트는 여기 한 곳에서 바꿉니다.
+  accent = 포인트(연한 핑크), accent-2 = 보조(연한 라벤더)
+*/
+@theme {
+  --color-bg: #09090d;
+  --color-surface: #101017;
+  --color-surface-2: #15151e;
+  --color-accent: #f9a8d4;
+  --color-accent-2: #c4b5fd;
+  --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont,
+    "Apple SD Gothic Neo", "Noto Sans KR", system-ui, sans-serif;
+  --animate-marquee: marquee 38s linear infinite;
+
+  @keyframes marquee {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 88px;
+  background: var(--color-bg);
+}
+
+body {
+  background: var(--color-bg);
+  color: #ededf2;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+  word-break: keep-all;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--color-accent) 35%, transparent);
+  color: #fff;
+}
+
+/* 키보드 포커스는 항상 또렷하게 */
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+  border-radius: 8px;
+}
+
+/* 은은한 그라디언트 텍스트 */
+.text-gradient {
+  background: linear-gradient(100deg, var(--color-accent) 0%, var(--color-accent-2) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* 카드 공통: 뒤의 별이 비쳐도 글씨가 또렷하도록 반투명 + 블러 */
+@layer components {
+  .card {
+    background:
+      linear-gradient(180deg, rgb(255 255 255 / 0.05), rgb(255 255 255 / 0.015)),
+      rgb(12 12 18 / 0.78);
+    -webkit-backdrop-filter: blur(14px);
+    backdrop-filter: blur(14px);
+    border: 1px solid rgb(255 255 255 / 0.08);
+    border-radius: 24px;
+  }
+}
+
+/* 가로 스크롤바 숨김 (탭 목록용) */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* 움직임 줄이기 설정을 존중합니다 */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
